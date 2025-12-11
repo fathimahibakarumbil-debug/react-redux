@@ -1,0 +1,25 @@
+.container {
+     text-align: center;
+       background: #e3e4f3;
+       height: 800px;
+     } 
+.box {
+     display: flex; 
+     justify-content: center;
+      flex-wrap: wrap;
+       gap: 20px;
+     }
+.card { 
+    background: rgb(235, 236, 238);
+     border-radius: 15px;
+      box-shadow: 2px 3px 7px 2px;
+       padding: 10px;
+        width: 199px;
+         margin-right: 30px; 
+         border: 1px solid rgba(115, 150, 215, 1);
+        } 
+.card img { 
+    width: 100%;
+     border-radius: 10px;
+      margin-bottom: 10px;
+     }

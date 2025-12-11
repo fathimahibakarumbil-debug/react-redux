@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    height: 80px;
+    width:100%;
+    background-color:rgb(122, 156, 220) ;
+    display: flex;
+    position:  fixed;
+    top: 0;
+    box-shadow: 2px 4px 7px 2px rgb(98, 103, 114);
+}
+.logo{
+    margin-top: 16px;
+    margin-left: 15px;
+}
+.search{
+    height: 40px;
+    width: 500px;
+    border-radius: 10px;
+    margin-top: 15px;
+    margin-left: 25px;
+}
+.btn1{
+    margin-left: 20px;
+    height: 45px;
+    width: 80px;
+    margin-top: 15px;
+    padding: 0px;
+    border-radius: 10px;
+    background-color: white;
+   
+}
+.btn1:hover{
+    background-color: rgb(137, 163, 212);
+    color: black;
+}

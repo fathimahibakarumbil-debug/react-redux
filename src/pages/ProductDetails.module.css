@@ -1,0 +1,28 @@
+.page{
+    text-align: center;
+     margin-top: 80px;
+     height:500px;
+     width: 98%;
+     justify-content: center ;
+     align-items: center;
+    padding: 15px;
+}
+.box{
+ height: 480px;
+ width: 500px;
+ border: 1px solid rgb(80, 135, 238) ;
+  background-color: rgba(219, 224, 234, 1);
+  margin-left: 360px;
+  box-shadow: 2px 5px 7px 2px rgb(83, 93, 112);
+}
+.btn{
+   height: 40px;
+   width: 100px;
+    margin-top: 10px; 
+    border-radius: 10px;
+     background-color:  rgba(115, 150, 215, 1);
+}
+.btn:hover{
+     background-color: rgb(62, 90, 141) ;
+    color: white;
+}
